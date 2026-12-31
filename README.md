@@ -19,6 +19,7 @@ Artificial Intelligence Graduate (Cairo University) building **predictive ML mod
 I am an **Artificial Intelligence graduate** from **Cairo University** focused on machine learning, predictive analytics, and retrieval-augmented LLM systems. I work across the full development lifecycle — from data preparation and feature engineering to model evaluation, API serving, and analytical dashboards.
 
 - **Focus:** Machine Learning, Predictive Analytics, NLP, RAG & LLM Applications
+- **Currently:** Freelance **AI Training & Evaluation Specialist** *(Jun 2023 – Present)* — crafting prompts to train, test, and refine LLM responses for accuracy, clarity, and guideline alignment
 - **Looking for:** Data Science, Machine Learning, AI Engineering, or Business Analyst roles *(Cairo or remote)*
 - **Education:** B.Sc. in Computer and Information Sciences (Major: Artificial Intelligence), Cairo University *(Graduated Jul 2025)*
 - **Languages:** Arabic *(Native)* · English *(Fluent / Professional Working Proficiency)*
