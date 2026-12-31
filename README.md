@@ -8,7 +8,7 @@ Artificial Intelligence Graduate (Cairo University) building **predictive ML mod
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-ramadan-1002bb172/)
 ![Location](https://img.shields.io/badge/Location-Cairo%2C%20Egypt-464646?style=for-the-badge)
-![Open to Work](https://img.shields.io/badge/Open%20to-DS%20%7C%20ML%20%7C%20AI%20Roles-7AB6C3?style=for-the-badge)
+![Open to Work](https://img.shields.io/badge/Open%20to-DS%20%7C%20ML%20%7C%20AI%20%7C%20BA%20Roles-7AB6C3?style=for-the-badge)
 
 </div>
 
@@ -19,7 +19,7 @@ Artificial Intelligence Graduate (Cairo University) building **predictive ML mod
 I am an **Artificial Intelligence graduate** from **Cairo University** focused on machine learning, predictive analytics, and retrieval-augmented LLM systems. I work across the full development lifecycle — from data preparation and feature engineering to model evaluation, API serving, and analytical dashboards.
 
 - **Focus:** Machine Learning, Predictive Analytics, NLP, RAG & LLM Applications
-- **Looking for:** Data Science, Machine Learning, or AI Engineering roles *(Cairo or remote)*
+- **Looking for:** Data Science, Machine Learning, AI Engineering, or Business Analyst roles *(Cairo or remote)*
 - **Education:** B.Sc. in Computer and Information Sciences (Major: Artificial Intelligence), Cairo University *(Graduated Jul 2025)*
 - **Languages:** Arabic *(Native)* · English *(Fluent / Professional Working Proficiency)*
 
